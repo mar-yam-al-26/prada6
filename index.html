@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prada | Milan, since 1913</title>
+  <meta name="description" content="A student website about Prada, the Italian fashion house founded in Milan in 1913.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Prada, home">PRADA</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <h1 id="hero-title">Prada. Milan, since 1913.</h1>
+          <p>It began as a leather goods shop in Milan's Galleria Vittorio Emanuele II. Today Prada is one of the most influential fashion houses in the world, known for clean shapes, unusual materials and ideas.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#collections">Explore the house</a>
+            <a class="btn btn-outline" href="about.html">Read our story</a>
+          </div>
+        </div>
+        <img class="hero-img" src="images/look1.svg" alt="Illustration of a black dress on a soft pink background" width="600" height="800">
+      </div>
+    </section>
+
+    <section class="section" id="collections" aria-labelledby="collections-title">
+      <div class="container">
+        <h2 id="collections-title">What Prada makes</h2>
+        <p class="section-intro">Clothing and accessories designed by Miuccia Prada and Raf Simons.</p>
+        <div class="cards">
+          <article class="card">
+            <img src="images/look2.svg" alt="Illustration of a beige dress" width="600" height="800">
+            <h3>Womenswear</h3>
+            <p>Ready-to-wear with precise cuts and unexpected combinations of fabric.</p>
+          </article>
+          <article class="card">
+            <img src="images/look3.svg" alt="Illustration of a rose-pink gown" width="600" height="800">
+            <h3>Menswear</h3>
+            <p>Tailoring and everyday clothes, shown twice a year in Milan.</p>
+          </article>
+          <article class="card">
+            <img src="images/look4.svg" alt="Illustration of a grey dress" width="600" height="800">
+            <h3>Bags and accessories</h3>
+            <p>Leather goods are where the house started, and they remain at its core.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lookbook" aria-labelledby="lookbook-title">
+      <div class="container">
+        <h2 id="lookbook-title">Colour and shape</h2>
+        <div class="gallery">
+          <div class="thumbs" role="group" aria-label="Choose an illustration">
+            <button type="button" aria-pressed="true" data-src="images/look1.svg" data-alt="Illustration of a black dress on a soft pink background"><img src="images/look1.svg" alt="Illustration 1"></button>
+            <button type="button" aria-pressed="false" data-src="images/look2.svg" data-alt="Illustration of a black dress on a beige background"><img src="images/look2.svg" alt="Illustration 2"></button>
+            <button type="button" aria-pressed="false" data-src="images/look3.svg" data-alt="Illustration of a pale dress on a rose background"><img src="images/look3.svg" alt="Illustration 3"></button>
+            <button type="button" aria-pressed="false" data-src="images/look4.svg" data-alt="Illustration of a black dress on a grey background"><img src="images/look4.svg" alt="Illustration 4"></button>
+          </div>
+          <img class="gallery-main" id="look-main" src="images/look1.svg" alt="Illustration of a black dress on a soft pink background" width="600" height="800">
+          <div class="gallery-text">
+            <h3>Simple silhouettes</h3>
+            <p>These illustrations show one shape in four palettes. Select a thumbnail to see it larger.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" aria-labelledby="values-title">
+      <div class="container">
+        <h2 id="values-title">What defines the house</h2>
+        <ul>
+          <li><h3>Ideas first</h3><p>Prada is known for design that questions what luxury looks like.</p></li>
+          <li><h3>Materials</h3><p>From fine leather to technical nylon, the choice of material is part of the design.</p></li>
+          <li><h3>Milan roots</h3><p>The house has been based in Milan since its first shop in 1913.</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Prada</h2>
+          <p>Italian fashion house, founded in Milan in 1913.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <p><a href="https://www.prada.com" target="_blank" rel="noopener">Official Prada website</a><br><a href="https://www.pradagroup.com" target="_blank" rel="noopener">Group website</a></p>
+        </div>
+        <div>
+          <h2>Headquarters</h2>
+          <p>Milan, Italy</p>
+        </div>
+      </div>
+      <p class="copyright">Unofficial student project for Web Page Design. Not affiliated with Prada. Information from public sources. All images are original illustrations.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
